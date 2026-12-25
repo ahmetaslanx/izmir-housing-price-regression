@@ -56,6 +56,13 @@ Instead of only printing the R² score, I also documented the reasoning behind k
 6. **Test Evaluation & Error Analysis:** Compared training and test metrics, checked error behavior on cheaper vs. more expensive homes, and reviewed three simple diagnostic plots.
 
 ---
+### Exploratory Data Analysis (EDA) Plots
+
+![Price Distribution by District and Correlation Heatmap](output1.png)
+
+*Left: price distribution by district (Urla stands out with the highest prices). Right: correlation heatmap of numeric features.*
+
+---
 
 ## Backward Elimination Summary
 
@@ -105,6 +112,7 @@ Training set results (`n = 800`), with **`Bornova`** as the reference district:
 * **Visual checks:** Checked three plots — *Residuals vs. Predicted* (spread around zero), *Error Distribution* (bell-shaped around zero), and *Actual vs. Predicted* (points close to the diagonal line).
 
 ---
+![Residual Analysis and Actual vs. Predicted Plots](output2.png)
 
 ## Key Decisions & Q&A Notes
 
