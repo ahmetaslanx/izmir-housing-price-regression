@@ -56,6 +56,11 @@ Projede sadece modelin R² skorunu almakla kalınmamış; **Simpson Paradoksu**,
 6. **Test Değerlendirmesi ve Hata Analizi:** Eğitim ve test skorları karşılaştırıldı; hataların ucuz/pahalı evlerdeki davranışı ve 3 kontrol grafiği incelendi.
 
 ---
+### Keşifçi Veri Analizi (EDA) Grafikleri
+
+![İlçeye Göre Fiyat Dağılımı ve Korelasyon Matrisi](output1.png)
+
+*Solda ilçelere göre fiyat dağılımı (Urla'nın yüksek fiyat bandı net görünüyor), sağda ise sayısal değişkenlerin genel korelasyon matrisi yer alıyor.*
 
 ## Değişken Eleme (*Backward Elimination*) Özeti
 
@@ -105,6 +110,7 @@ Referans ilçe **`Bornova`** olmak üzere eğitim seti (`n = 800`) üzerindeki k
 * **Kontrol grafikleri:** *Hatalar vs. Tahmin* (sıfır etrafında dengeli dağılım), *Hata Dağılımı* (sıfır merkezli çan eğrisi) ve *Gerçek vs. Tahmin* (noktalar `tam isabet` çizgisine yakın) grafikleriyle model görsel olarak doğrulandı.
 
 ---
+![Hata Analizi ve Gerçek vs. Tahmin Grafikleri](output2.png)
 
 ## Sorgulama ve Neden–Sonuç Notları
 
